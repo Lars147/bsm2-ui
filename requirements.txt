@@ -1,4 +1,4 @@
-streamlit==1.42.2
+streamlit==1.54.0
 bsm2-python
 matplotlib
 pandas
